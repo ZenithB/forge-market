@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "forge-markets",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["-w", "server", "run", "start"],
+      "port": 8787,
+      "autoPort": true,
+      "env": { "MARKETS_ALWAYS_OPEN": "1" }
+    }
+  ]
+}
